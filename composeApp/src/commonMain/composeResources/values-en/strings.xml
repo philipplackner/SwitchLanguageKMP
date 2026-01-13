@@ -1,0 +1,4 @@
+<resources>
+    <string name="hello_world">Hello world!</string>
+    <string name="select_language">Select language</string>
+</resources>
